@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tạo QR - Hansi</title>
+<style>
+*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;padding:20px;background:linear-gradient(135deg,#211b42,#4a326e);font:16px Arial;color:#fff}.card{width:min(100%,480px);padding:30px;border:1px solid #ffffff35;border-radius:22px;background:#ffffff12;text-align:center;box-shadow:0 20px 60px #08051e66}h1{margin-top:0}p{color:#e4d9f1;line-height:1.6}input{width:100%;padding:14px;border:0;border-radius:10px;margin:10px 0 14px;font-size:15px}button{padding:13px 20px;border:0;border-radius:30px;background:#ffabd2;color:#29183c;font-weight:bold;cursor:pointer}#qrcode{margin:22px auto 0;background:#fff;padding:12px;width:max-content;border-radius:12px}#qrcode:empty{display:none}#download{display:none;margin-top:15px;color:#ffe4f1}small{display:block;color:#cfc2df;margin-top:18px}
+</style></head><body><main class="card"><h1>✦ Tạo mã QR cho Hansi ✦</h1><p>Dán đường dẫn website sau khi bạn xuất bản lên GitHub Pages hoặc Netlify.</p>
+<input id="url" type="url" placeholder="https://ten-cua-ban.github.io/hansi-birthday/" aria-label="Đường dẫn website">
+<button id="make">Tạo mã QR</button><div id="qrcode"></div><a id="download" download="hansi-birthday-qr.png">Tải ảnh mã QR</a><small>Mẹo: Dùng điện thoại quét thử mã QR trước khi gửi cho bạn nhé.</small></main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+<script>
+const input=document.getElementById('url'),out=document.getElementById('qrcode'),download=document.getElementById('download');
+document.getElementById('make').addEventListener('click',()=>{const value=input.value.trim();if(!/^https?:\\/\\//i.test(value)){alert('Bạn hãy nhập đường dẫn website đầy đủ, bắt đầu bằng https://');return}out.innerHTML='';new QRCode(out,{text:value,width:240,height:240,colorDark:'#17132f',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});setTimeout(()=>{const img=out.querySelector('img')||out.querySelector('canvas');const data=img.tagName==='CANVAS'?img.toDataURL('image/png'):img.src;download.href=data;download.style.display='inline-block';download.textContent='Tải mã QR PNG'},300)});
+</script></body></html>

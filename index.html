@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17132f">
+  <title>Happy Birthday, Hansi!</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="celebration" aria-hidden="true"></canvas>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="page">
+    <header class="topbar">
+      <span class="brand">✦ A LITTLE CELEBRATION ✦</span>
+      <button class="sound-btn" id="soundBtn" type="button" aria-pressed="false">♫ Bật nhạc</button>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">TODAY IS ALL ABOUT YOU</p>
+      <h1>Happy Birthday<br><span>Hansi!</span></h1>
+      <p class="subtitle">Một ngày thật đặc biệt dành cho một người bạn đặc biệt.</p>
+      <div class="cake-scene" aria-label="Bánh sinh nhật 3D trang trí nến">
+        <div class="cake-shadow"></div>
+        <div class="cake">
+          <div class="candle candle-a"><i></i></div>
+          <div class="candle candle-b"><i></i></div>
+          <div class="candle candle-c"><i></i></div>
+          <div class="icing"><b></b><b></b><b></b><b></b><b></b></div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+        <span class="float-heart heart-a">♥</span><span class="float-heart heart-b">✦</span>
+      </div>
+      <button class="primary-btn" id="openLetter" type="button">Mở lời chúc <span>↗</span></button>
+      <p class="tiny-hint">Kéo xuống để khám phá món quà nhỏ nhé</p>
+    </section>
+
+    <section class="letter-section" id="letter">
+      <div class="section-label">01 / A NOTE FOR YOU</div>
+      <article class="letter-card">
+        <div class="letter-stamp">✉</div>
+        <p class="letter-kicker">Gửi Hansi,</p>
+        <h2>Chúc mừng sinh nhật nha mày!</h2>
+        <p class="letter-copy">Tuổi mới chúc mày luôn vui vẻ. Hy vọng tuổi mới của mày sẽ thật nhiều niềm vui và bớt làm biếng đi nhé.</p>
+        <p class="letter-sign">Chúc mày có một ngày sinh nhật thật đáng nhớ! <span>✦</span></p>
+      </article>
+    </section>
+
+    <section class="gift-section">
+      <div class="section-label">02 / A LITTLE SURPRISE</div>
+      <h2>Có một món quà cho mày!</h2>
+      <p class="section-desc">Nhấn vào hộp quà để mở bất ngờ nhé.</p>
+      <button class="gift-button" id="giftButton" type="button" aria-label="Mở hộp quà">
+        <span class="gift-glow"></span><span class="gift-lid"></span>
+        <span class="gift-box"><i></i></span><span class="gift-bow"></span>
+        <span class="gift-spark spark-one">✦</span><span class="gift-spark spark-two">✧</span>
+      </button>
+      <p class="gift-result" id="giftResult" aria-live="polite">Một chiếc hộp nhỏ, chứa thật nhiều lời chúc tốt đẹp.</p>
+    </section>
+
+    <footer><span>MADE WITH FRIENDSHIP</span><strong>✦ HANSI ✦</strong><span>HAVE THE BEST BIRTHDAY</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
