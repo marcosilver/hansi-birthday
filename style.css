@@ -1,0 +1,60 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+:root{--ink:#fff8ff;--muted:#c9bfdc;--pink:#ff8fc7;--violet:#a78bfa;--gold:#ffe3a1}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'DM Sans',sans-serif;background:radial-gradient(ellipse at 50% 5%,#40306b 0,#211b42 38%,#121126 100%);overflow-x:hidden}
+#celebration{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.ambient{position:fixed;width:380px;height:380px;border-radius:50%;filter:blur(90px);opacity:.18;pointer-events:none}
+.ambient-one{background:#fa70c0;top:15%;left:-230px}.ambient-two{background:#8172ff;right:-240px;top:55%}
+.page{width:min(100% - 40px,980px);margin:auto;position:relative;z-index:1}
+.topbar{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff18}
+.brand,.section-label,footer span{font-size:10px;letter-spacing:2.5px;font-weight:800;color:#d9c9f3}
+.sound-btn{border:1px solid #ffffff35;background:#ffffff0d;color:white;padding:10px 16px;border-radius:30px;font:600 12px 'DM Sans';cursor:pointer;backdrop-filter:blur(10px)}
+.hero{text-align:center;padding:76px 0 95px;min-height:720px}
+.eyebrow{color:var(--gold);letter-spacing:4px;font-size:10px;font-weight:800}
+h1{font:800 clamp(48px,9vw,92px)/.98 'Playfair Display',serif;letter-spacing:-3px;margin:18px 0 15px;text-shadow:0 8px 35px #ff8fc744}
+h1 span{background:linear-gradient(100deg,#fff0b8,#ff9ecf 45%,#c7b5ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle,.section-desc{color:var(--muted);font-size:14px}
+.cake-scene{height:300px;position:relative;display:flex;justify-content:center;align-items:center;perspective:900px;margin:12px auto 0}
+.cake{position:relative;width:220px;height:190px;transform-style:preserve-3d;transform:rotateX(5deg) rotateY(-8deg);animation:float 4s ease-in-out infinite}
+.cake-shadow{position:absolute;width:245px;height:34px;background:#05041588;filter:blur(17px);border-radius:50%;top:235px}
+.cake-bottom,.cake-middle{position:absolute;left:10px;width:200px;border-radius:50% / 18%;box-shadow:inset -14px -8px 0 #00000017, inset 8px 6px 0 #ffffff25}
+.cake-bottom{height:78px;bottom:24px;background:linear-gradient(90deg,#ff8400,#ffe19b 55%,#c70b0b)}
+.cake-middle{height:68px;bottom:75px;left:22px;width:176px;background:linear-gradient(90deg,#fff700,#f7f89a 55%,#d4e213)}
+.cake-top{position:absolute;z-index:2;left:22px;bottom:119px;width:176px;height:58px;border-radius:50%;background:linear-gradient(120deg,#ffffac,#faf886 70%,#fffc47);box-shadow:inset -10px -8px 0 #d76aa72c}
+.icing{position:absolute;z-index:3;left:22px;bottom:98px;width:176px;height:36px;display:flex;justify-content:space-around}
+.icing b{width:18px;height:26px;background:#fff1b8;border-radius:0 0 12px 12px;box-shadow:inset -4px 0 #f7edb7}
+.cake-plate{position:absolute;bottom:10px;left:-2px;width:224px;height:28px;border-radius:50%;background:linear-gradient(#fff3ff,#b7a4d8);box-shadow:0 8px 20px #05041555}
+.candle{position:absolute;z-index:4;bottom:161px;width:9px;height:47px;border-radius:4px;background:repeating-linear-gradient(135deg,#fff 0 6px,#ff83b9 6px 11px);box-shadow:0 0 8px #fff7}
+.candle-a{left:75px}.candle-b{left:106px;height:56px;bottom:165px}.candle-c{left:137px}
+.candle i{position:absolute;width:12px;height:17px;border-radius:80% 10% 70% 50%;background:radial-gradient(circle at 60% 65%,#fff9a7 0 15%,#ffb24b 45%,#ff6d9d 75%);top:-19px;left:-2px;transform:rotate(8deg);filter:drop-shadow(0 0 9px #ffbd62);animation:flicker .8s infinite alternate}
+.float-heart{position:absolute;color:#ffc0e0;text-shadow:0 0 20px #ff83c8;animation:drift 3s ease-in-out infinite}.heart-a{left:22%;top:45px;font-size:25px}.heart-b{right:22%;top:90px;font-size:26px;animation-delay:1s}
+.primary-btn{border:0;border-radius:40px;padding:15px 25px;background:linear-gradient(100deg,#ff8fc7,#a58bff);color:#241738;font-weight:800;cursor:pointer;box-shadow:0 10px 30px #b66be855;transition:.25s}
+.primary-btn:hover{transform:translateY(-3px);box-shadow:0 15px 35px #b66be877}.primary-btn span{margin-left:12px}
+.tiny-hint{font-size:10px;color:#a99cbe;margin-top:22px;letter-spacing:1px}
+.letter-section,.gift-section{padding:60px 0 90px;text-align:center;scroll-margin-top:30px}
+.section-label{color:var(--gold);margin-bottom:24px}
+.letter-card{position:relative;text-align:left;max-width:650px;margin:auto;padding:48px clamp(25px,7vw,65px);border:1px solid #ffffff35;border-radius:22px;background:linear-gradient(135deg,#ffffff1c,#ffffff08);box-shadow:0 25px 70px #08061d66;backdrop-filter:blur(15px);transform:rotateX(2deg)}
+.letter-stamp{position:absolute;right:30px;top:24px;color:#ffc2df;font-size:25px}
+.letter-kicker{color:#ffd6e9;font-weight:700}
+.letter-card h2,.gift-section h2{font:700 clamp(25px,4vw,36px) 'Playfair Display',serif}
+.letter-copy{color:#e6ddec;font-size:16px;line-height:1.9;max-width:510px}
+.letter-sign{margin-top:28px;color:#c9b9df;font-size:13px}.letter-sign span{color:var(--gold)}
+.gift-section{padding-top:45px}.gift-section h2{margin:0 0 8px}.gift-section .section-desc{margin-bottom:10px}
+.gift-button{position:relative;display:block;width:190px;height:180px;margin:10px auto 0;border:0;background:none;cursor:pointer;perspective:500px;filter:drop-shadow(0 22px 18px #05041566)}
+.gift-box{position:absolute;left:27px;bottom:12px;width:136px;height:105px;border-radius:8px 8px 14px 14px;background:linear-gradient(110deg,#d65a9d,#ff9dca 55%,#c74d91);box-shadow:inset -12px -8px #8c326a44;transform:skewY(-2deg)}
+.gift-box:after{content:"";position:absolute;left:57px;top:0;width:23px;height:100%;background:linear-gradient(90deg,#ffe7a8,#fff1c8,#e7ae66)}
+.gift-lid{position:absolute;z-index:2;left:18px;top:52px;width:154px;height:35px;border-radius:8px;background:linear-gradient(#ffcae2,#ec78b1);box-shadow:inset 0 -6px #bd508a55;transition:transform .8s}
+.gift-bow{position:absolute;z-index:3;left:81px;top:25px;width:30px;height:30px;border:9px solid #ffe4a3;border-radius:80% 10% 80% 10%;transform:rotate(45deg);transition:transform .8s}
+.gift-box i{position:absolute;z-index:2;left:57px;top:0;width:23px;height:100%;background:#ffe4a3}
+.gift-glow{position:absolute;inset:20px;border-radius:50%;background:#ff92c7;filter:blur(35px);opacity:.25}
+.gift-button.open .gift-lid{transform:translate(18px,-50px) rotate(18deg)}.gift-button.open .gift-bow{transform:translate(22px,-52px) rotate(75deg)}
+.gift-spark{position:absolute;color:#ffe9a8;opacity:0;transition:.4s}.spark-one{top:15px;left:15px}.spark-two{right:10px;top:35px}
+.gift-button.open .gift-spark{opacity:1;animation:drift 1.2s infinite}
+.gift-result{min-height:25px;color:#f5d9ec;font-size:13px;margin-top:0}
+footer{border-top:1px solid #ffffff20;padding:25px 0 35px;display:flex;justify-content:space-between;gap:12px;align-items:center;text-align:center}
+footer span{font-size:8px;letter-spacing:1.4px}footer strong{font:700 13px 'Playfair Display';color:#ffb9db;letter-spacing:2px}
+@keyframes float{0%,100%{transform:translateY(0) rotateX(5deg) rotateY(-8deg)}50%{transform:translateY(-12px) rotateX(5deg) rotateY(-8deg)}}
+@keyframes flicker{from{transform:scale(.9) rotate(-4deg)}to{transform:scale(1.08) rotate(5deg)}}
+@keyframes drift{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-13px) rotate(12deg)}}
+@media(max-width:600px){.page{width:min(100% - 28px,980px)}.hero{padding-top:60px;min-height:680px}h1{letter-spacing:-2px}.cake-scene{transform:scale(.88);margin:-5px auto}.letter-section,.gift-section{padding:45px 0 65px}.letter-card{padding:42px 25px}footer{flex-direction:column;gap:10px}}
